@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Приватність: Layerdrop - HTML to Layout</title>
-<meta name="description" content="Які дані обробляє плагін Layerdrop - HTML to Layout і цей сайт. Власного сервера й аналітики в плагіна немає.">
-<link rel="canonical" href="https://ihorbliz.github.io/layerdrop/privacy/">
-<link rel="alternate" hreflang="uk" href="https://ihorbliz.github.io/layerdrop/privacy/">
-<link rel="alternate" hreflang="en" href="https://ihorbliz.github.io/layerdrop/en/privacy/">
-<link rel="alternate" hreflang="x-default" href="https://ihorbliz.github.io/layerdrop/en/privacy/">
+<meta name="description" content="Які дані обробляють плагін Layerdrop - HTML to Layout, розширення Layerdrop для Chrome і цей сайт. Власного сервера й аналітики в плагіна немає.">
+<link rel="canonical" href="https://info-craft.github.io/layerdrop/privacy/">
+<link rel="alternate" hreflang="uk" href="https://info-craft.github.io/layerdrop/privacy/">
+<link rel="alternate" hreflang="en" href="https://info-craft.github.io/layerdrop/en/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://info-craft.github.io/layerdrop/en/privacy/">
 <meta name="theme-color" content="#F4F4EE">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/icon-128.png" type="image/png">
@@ -22,6 +22,7 @@
   <a class="logo" href="../"><img src="../assets/icon.svg" alt="" width="34" height="34">Layerdrop</a>
   <nav aria-label="Розділи">
     <a href="../#features">Функції</a>
+    <a href="../chrome/">Розширення</a>
     <a href="../#compare">Порівняння</a>
     <a href="../#install">Встановлення</a>
     <a href="../#faq">Питання</a>
@@ -35,9 +36,9 @@
 </header>
 
 <main id="main" class="page">
-  <p class="mono">Оновлено 6 листопада 2026 року</p>
+  <p class="mono">Оновлено 11 грудня 2026 року</p>
   <h1>Приватність</h1>
-  <p class="lede">Layerdrop не має власного сервера, облікових записів і аналітики. Ваші файли лишаються на вашому комп'ютері та у файлі Figma.</p>
+  <p class="lede">Layerdrop не має власного сервера, облікових записів і аналітики. Це стосується і плагіна Figma, і розширення для Chrome. Ваші файли лишаються на вашому комп'ютері та у файлі Figma.</p>
 
   <h2>Що робить плагін</h2>
   <ul class="rows">
@@ -56,6 +57,18 @@
     <li><span class="label">Доступ до мережі</span><div class="text">Figma показує для плагіна мітку Unrestricted, бо сторінка може посилатися на будь-який домен, і наперед їх не знати.</div></li>
   </ul>
 
+  <h2 id="chrome">Розширення Chrome</h2>
+  <p class="body-text gap-b">Розширення Layerdrop для Chrome зберігає відкриту сторінку у файл <code>.layerdrop</code>, який потім читає плагін. Ось що воно робить із даними:</p>
+  <ul class="rows">
+    <li><span class="label">Що воно читає</span><div class="text">Лише вкладку, де ви натиснули «Зняти сторінку», і лише в цю мить: текст, розмітку, стилі, картинки й шрифти сторінки. Інші вкладки й історію браузера розширення не бачить.</div></li>
+    <li><span class="label">Куди це йде</span><div class="text">У файл у вашій папці завантажень. Нам нічого не надсилається, бо сервера в розширення немає. Файл ніде, крім вашого комп'ютера, не зберігається, доки ви самі його не передасте.</div></li>
+    <li><span class="label">Особисті дані</span><div class="text">Якщо на сторінці є ваше ім'я, листи чи інші особисті дані, вони потраплять у файл, як і на знімок екрана. Поводьтесь із файлом як із самою сторінкою. Значення полів пароля у файл не потрапляють.</div></li>
+    <li><span class="label">Запити</span><div class="text">Розширення ще раз завантажує картинки, шрифти й стилі, на які посилається сторінка, з тих самих адрес, щоб вкласти їх у файл. Для відео з YouTube воно завантажує обкладинку з <code>i.ytimg.com</code>. Якщо ви дали дозвіл на всі сайти, такі запити йдуть разом із cookie цих сайтів, як і у звичайному браузері. Інших запитів немає.</div></li>
+    <li><span class="label">Що зберігається</span><div class="text">У сховищі розширення на вашому пристрої: вибрана мова й галочки опцій.</div></li>
+    <li><span class="label">Дозволи</span><div class="text"><code>activeTab</code> дає доступ до вкладки, де натиснули кнопку. <code>scripting</code> запускає на ній знімання. Доступ до всіх сайтів необов'язковий: Chrome питає про нього окремо, і його можна вимкнути будь-коли.</div></li>
+    <li><span class="label">Аналітика</span><div class="text">Немає. Розширення не збирає статистику, не продає й не передає дані третім сторонам і не використовує їх ні для чого, крім створення файла.</div></li>
+  </ul>
+
   <h2>Цей сайт</h2>
   <ul class="rows">
     <li><span class="label">Що тут є</span><div class="text">Статичні сторінки. Без форм, cookie й аналітики. Шрифти лежать на самому сайті.</div></li>
@@ -63,7 +76,7 @@
   </ul>
 
   <h2>Контакт</h2>
-  <p class="body-text">Контакт підтримки буде вказано на сторінці плагіна у Figma Community після публікації.</p>
+  <p class="body-text">Питання й повідомлення про помилки залишайте в коментарях на <a href="https://www.figma.com/community/plugin/1700656590680542626" rel="noopener">сторінці плагіна у Figma Community</a> або у вкладці підтримки розширення в Chrome Web Store.</p>
 </main>
 
 <footer>
