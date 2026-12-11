@@ -12,7 +12,8 @@ if (COMMUNITY_URL) {
   });
 }
 
-// The extension's Chrome Web Store address. Chrome gives it after the first upload, before review ends.
+// The extension's Chrome Web Store address. Set before review ended: publish the site only once the extension is approved,
+// or the install button leads to a page that is not public yet.
 var CHROME_STORE_URL = "";
 
 if (CHROME_STORE_URL) {

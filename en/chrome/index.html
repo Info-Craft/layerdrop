@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chrome extension: Layerdrop - HTML to Layout</title>
+<title>Chrome extension: HTML to Figma - Layerdrop</title>
 <meta name="description" content="The Layerdrop Chrome extension saves the open page to a file, and the Layerdrop plugin turns it into editable Figma layers. Works on pages behind a login. Free, Beta.">
 <link rel="canonical" href="https://info-craft.github.io/layerdrop/en/chrome/">
 <link rel="alternate" hreflang="uk" href="https://info-craft.github.io/layerdrop/chrome/">
@@ -41,7 +41,7 @@
     <div class="hero-copy">
       <p class="mono">Layerdrop for Chrome. Free, Beta</p>
       <h1>The open page.<br>Layers <span class="ink2">in Figma</span></h1>
-      <p class="lede">The extension saves the page you have open in Chrome to a <code>.layerdrop</code> file. The Layerdrop plugin in Figma turns it into editable layers. It works on pages behind a login and on JavaScript sites, with no need to save the page by hand.</p>
+      <p class="lede">The extension saves the page you have open in Chrome to a <code>.layerdrop</code> file. The Layerdrop plugin in Figma turns it into editable layers. The page can also be saved as one HTML file or a ZIP. It works on pages behind a login and on JavaScript sites, with no need to save the page by hand.</p>
       <div class="actions">
         <a class="btn" href="#" data-chrome-link hidden>Add from Chrome Web Store</a>
         <a class="btn" href="https://www.figma.com/community/plugin/1700656590680542626" rel="noopener">Plugin on Figma Community</a>
@@ -49,7 +49,7 @@
       <p class="status" data-chrome-pending>The extension is in review at the Chrome Web Store. The install link will appear here.</p>
     </div>
     <figure class="hero-shot">
-      <div class="sheet"><img src="../../assets/shots/chrome-popup.png" width="1280" height="800" alt="The Layerdrop extension window over an open page: the options Hover states, Banners and pop-ups, Dark theme, and the Capture page button."></div>
+      <div class="sheet"><img src="../../assets/shots/chrome-popup.png" width="1280" height="800" alt="The Layerdrop extension window over an open page: the Save as choice of Layerdrop, Single file and Full page, the options Hover states, Banners and pop-ups, Dark theme, and the Capture page button."></div>
       <figcaption>The extension window. It is also available in Ukrainian.</figcaption>
     </figure>
   </div>
@@ -66,14 +66,24 @@
   </ul>
 </section>
 
+<section id="formats">
+  <h2>Save <span class="ink2">as</span></h2>
+  <ul class="rows">
+    <li><span class="label">Layerdrop</span><div class="text">Always selected first. A <code>.layerdrop</code> file made for the plugin: hover states, the dark theme, banners and pop-ups come through only in this format.</div></li>
+    <li><span class="label">Single file (.html)</span><div class="text">One file with images, styles and fonts inside. It opens in any browser, and the plugin imports it too.</div></li>
+    <li><span class="label">Full page (.zip)</span><div class="text">A zip with <code>index.html</code> and a folder of images, styles and fonts. The plugin imports it at any width.</div></li>
+  </ul>
+  <p class="after body-text">The page's scripts are left out of the HTML and ZIP copies. Typed passwords are masked in every format.</p>
+</section>
+
 <section id="how">
   <h2>How it <span class="ink2">works</span></h2>
   <ol class="rows steps">
     <li><span class="num">1</span><div class="text">Open the page. Open any menus, dialogs or FAQ answers that need a click yourself.</div></li>
-    <li><span class="num">2</span><div class="text">Click the Layerdrop icon, choose the options and click Capture page.</div></li>
+    <li><span class="num">2</span><div class="text">Click the Layerdrop icon, pick a format and options, and click Capture page.</div></li>
     <li><span class="num">3</span><div class="text">The first time, the extension explains why it asks for access to all sites. You can allow it or capture without it.</div></li>
     <li><span class="num">4</span><div class="text">While capturing, a blue screen with the steps and a Cancel button covers the page. Afterwards the page comes back as it was. Please stay on the tab.</div></li>
-    <li><span class="num">5</span><div class="text">The <code>.layerdrop</code> file appears in your downloads. Open the Layerdrop plugin in Figma, drop the file into its window and click Import.</div></li>
+    <li><span class="num">5</span><div class="text">The file appears in your downloads. Open the Layerdrop plugin in Figma, drop the file into its window and click Import.</div></li>
   </ol>
   <p class="after body-text">You need Layerdrop plugin 2.1 or newer. The capture is as wide as the browser window. For the narrow version of a site, turn on device mode in DevTools.</p>
 </section>
@@ -102,7 +112,7 @@
 <footer>
   <a class="logo" href="../"><img src="../../assets/icon.svg" alt="" width="28" height="28">Layerdrop</a>
   <nav aria-label="Sections"><a href="../#features">Features</a><a href="./">Extension</a><a href="../#install">Install</a><a href="../roadmap/">Roadmap</a></nav>
-  <p>This page describes extension version 1.0 Beta. <a href="../privacy/">Privacy</a></p>
+  <p>This page describes extension version 1.1 Beta. <a href="../privacy/">Privacy</a></p>
   <p>An independent extension, not affiliated with Figma, Inc. or Google. Figma is a trademark of Figma, Inc. Chrome is a trademark of Google LLC.</p>
 </footer>
 </body>

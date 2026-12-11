@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Розширення Chrome: Layerdrop - HTML to Layout</title>
+<title>Розширення Chrome: HTML to Figma - Layerdrop</title>
 <meta name="description" content="Розширення Layerdrop для Chrome зберігає відкриту сторінку у файл, а плагін Layerdrop робить із нього редаговані шари Figma. Працює на сторінках за логіном. Безкоштовно, Beta.">
 <link rel="canonical" href="https://info-craft.github.io/layerdrop/chrome/">
 <link rel="alternate" hreflang="uk" href="https://info-craft.github.io/layerdrop/chrome/">
@@ -41,7 +41,7 @@
     <div class="hero-copy">
       <p class="mono">Layerdrop для Chrome. Безкоштовно, Beta</p>
       <h1>Відкрита сторінка.<br>Шари <span class="ink2">у Figma</span></h1>
-      <p class="lede">Розширення зберігає сторінку, відкриту в Chrome, у файл <code>.layerdrop</code>. Плагін Layerdrop у Figma робить із нього редаговані шари. Працює на сторінках за логіном і на JavaScript, сторінку зберігати вручну не треба.</p>
+      <p class="lede">Розширення зберігає сторінку, відкриту в Chrome, у файл <code>.layerdrop</code>. Плагін Layerdrop у Figma робить із нього редаговані шари. Сторінку можна зберегти й одним HTML або ZIP. Працює на сторінках за логіном і на JavaScript, сторінку зберігати вручну не треба.</p>
       <div class="actions">
         <a class="btn" href="#" data-chrome-link hidden>Встановити з Chrome Web Store</a>
         <a class="btn" href="https://www.figma.com/community/plugin/1700656590680542626" rel="noopener">Плагін у Figma Community</a>
@@ -49,7 +49,7 @@
       <p class="status" data-chrome-pending>Розширення проходить рецензію в Chrome Web Store. Посилання на встановлення з'явиться тут.</p>
     </div>
     <figure class="hero-shot">
-      <div class="sheet"><img src="../assets/shots/chrome-popup.png" width="1280" height="800" alt="Вікно розширення Layerdrop над відкритою сторінкою: опції Hover-стани, Банери й спливаючі вікна, Темна тема та кнопка Capture page."></div>
+      <div class="sheet"><img src="../assets/shots/chrome-popup.png" width="1280" height="800" alt="Вікно розширення Layerdrop над відкритою сторінкою: вибір формату Layerdrop, Single file і Full page, опції Hover-стани, Банери й спливаючі вікна, Темна тема та кнопка Capture page."></div>
       <figcaption>Вікно розширення англійською. Воно також доступне українською.</figcaption>
     </figure>
   </div>
@@ -66,14 +66,24 @@
   </ul>
 </section>
 
+<section id="formats">
+  <h2>Зберегти <span class="ink2">як</span></h2>
+  <ul class="rows">
+    <li><span class="label">Layerdrop</span><div class="text">Завжди вибраний першим. Файл <code>.layerdrop</code> для плагіна: hover-стани, темна тема, банери й спливаючі вікна переносяться лише в цьому форматі.</div></li>
+    <li><span class="label">Один файл (.html)</span><div class="text">Картинки, стилі й шрифти всередині. Відкривається в будь-якому браузері, плагін теж його імпортує.</div></li>
+    <li><span class="label">Архів (.zip)</span><div class="text"><code>index.html</code> і папка картинок, стилів і шрифтів. Плагін імпортує його з будь-якою шириною.</div></li>
+  </ul>
+  <p class="after body-text">Скрипти сторінки в копії HTML і ZIP не потрапляють. Введені паролі маскуються в кожному форматі.</p>
+</section>
+
 <section id="how">
   <h2>Як це <span class="ink2">працює</span></h2>
   <ol class="rows steps">
     <li><span class="num">1</span><div class="text">Відкрийте сторінку. Меню, вікна й відповіді FAQ, які відкриваються кліком, відкрийте вручну.</div></li>
-    <li><span class="num">2</span><div class="text">Натисніть значок Layerdrop, виберіть опції й натисніть «Зняти сторінку».</div></li>
+    <li><span class="num">2</span><div class="text">Натисніть значок Layerdrop, виберіть формат і опції й натисніть «Зняти сторінку».</div></li>
     <li><span class="num">3</span><div class="text">Першого разу розширення пояснить, навіщо дозвіл на всі сайти. Можна погодитись або знімати без нього.</div></li>
     <li><span class="num">4</span><div class="text">На час знімання сторінку закриває синій екран із кроками й кнопкою «Скасувати». Після нього сторінка повертається такою самою. Не перемикайте вкладку.</div></li>
-    <li><span class="num">5</span><div class="text">Файл <code>.layerdrop</code> з'явиться в завантаженнях. Відкрийте плагін Layerdrop у Figma, киньте файл у вікно й натисніть «Зчитати».</div></li>
+    <li><span class="num">5</span><div class="text">Файл з'явиться в завантаженнях. Відкрийте плагін Layerdrop у Figma, киньте файл у вікно й натисніть «Зчитати».</div></li>
   </ol>
   <p class="after body-text">Потрібен плагін Layerdrop версії 2.1 або новішої. Ширина знімка дорівнює ширині вікна браузера. Для вузької версії сайту ввімкніть режим пристрою в DevTools.</p>
 </section>
@@ -102,7 +112,7 @@
 <footer>
   <a class="logo" href="../"><img src="../assets/icon.svg" alt="" width="28" height="28">Layerdrop</a>
   <nav aria-label="Розділи"><a href="../#features">Функції</a><a href="./">Розширення</a><a href="../#install">Встановлення</a><a href="../roadmap/">Плани</a></nav>
-  <p>Сторінка описує розширення версії 1.0 Beta. <a href="../privacy/">Приватність</a></p>
+  <p>Сторінка описує розширення версії 1.1 Beta. <a href="../privacy/">Приватність</a></p>
   <p>Незалежне розширення, не пов'язане з Figma, Inc. чи Google. Figma є торговою маркою Figma, Inc., Chrome є торговою маркою Google LLC.</p>
 </footer>
 </body>

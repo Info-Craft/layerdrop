@@ -1,8 +1,8 @@
-# Сайт Layerdrop - HTML to Layout
+# Сайт HTML to Figma - Layerdrop
 
 Статичний сайт без збірки. Українська лежить у корені, англійська в `en/`. Приватність: `privacy/` і `en/privacy/`. План розвитку: `roadmap/` і `en/roadmap/`.
 
-Стилі: `assets/site.css`, за `docs/design-system.md`. Якщо змінюєш CSS, збільш `?v=` у посиланні на нього на всіх сторінках, інакше браузери покажуть стару версію. Перегляд: `py -m http.server 4180 --directory site`.
+Стилі: `assets/site.css`, за `figma-plugin/docs/design-system.md`. Якщо змінюєш CSS, збільш `?v=` у посиланні на нього на всіх сторінках, інакше браузери покажуть стару версію. Перегляд: `py -m http.server 4180 --directory site`.
 
 ## Що замінювати
 
@@ -32,7 +32,7 @@
 
 Кадри `frame-*` це вигляд вигаданої сторінки `tools/demo/index.html` у браузері, а не результат імпорту. `hero-figma.png` і `window.png` зняті з Figma після її справжнього імпорту. Після публікації їх варто зняти ще раз, бо зараз у заголовку вікна написано Developer VM.
 
-Скрипти в `tools/` працюють лише в основному репозиторії: `render-shots.py` малює кадри й обкладинку, `crop-shots.py` вирізає перемикачі й блок шрифтів зі слайдів `docs/community/`.
+Скрипти в `tools/` працюють лише в основному репозиторії: `render-shots.py` малює кадри й обкладинку, `crop-shots.py` вирізає перемикачі й блок шрифтів зі слайдів `figma-plugin/docs/community/`.
 
 ## Шрифти
 
