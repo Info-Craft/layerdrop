@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://info-craft.github.io/layerdrop/sitemap.xml
+Sitemap: https://layerdrop.infocraft.com.ua/sitemap.xml

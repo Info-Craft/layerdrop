@@ -1,87 +1,15 @@
 <!doctype html>
-<html lang="uk">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Приватність: HTML to Figma - Layerdrop</title>
-<meta name="description" content="Які дані обробляють плагін HTML to Figma - Layerdrop, розширення Layerdrop для Chrome і цей сайт. Власного сервера й аналітики в плагіна немає.">
-<link rel="canonical" href="https://info-craft.github.io/layerdrop/privacy/">
-<link rel="alternate" hreflang="uk" href="https://info-craft.github.io/layerdrop/privacy/">
-<link rel="alternate" hreflang="en" href="https://info-craft.github.io/layerdrop/en/privacy/">
-<link rel="alternate" hreflang="x-default" href="https://info-craft.github.io/layerdrop/en/privacy/">
-<meta name="theme-color" content="#F4F4EE">
-<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-<link rel="icon" href="../assets/icon-128.png" type="image/png">
-<link rel="preload" href="../assets/fonts/fira-sans-extra-condensed-900-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=6">
-<script src="../assets/community-link.js" defer></script>
+<title>Layerdrop has moved</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://layerdrop.infocraft.com.ua/privacy/">
+<meta http-equiv="refresh" content="0; url=https://layerdrop.infocraft.com.ua/privacy/">
+<script>location.replace("https://layerdrop.infocraft.com.ua/privacy/" + location.hash);</script>
 </head>
 <body>
-<a class="skip" href="#main">До вмісту</a>
-<header class="top">
-  <a class="logo" href="../"><img src="../assets/icon.svg" alt="" width="34" height="34">Layerdrop</a>
-  <nav aria-label="Розділи">
-    <a href="../#features">Функції</a>
-    <a href="../chrome/">Розширення</a>
-    <a href="../#compare">Порівняння</a>
-    <a href="../#install">Встановлення</a>
-    <a href="../#faq">Питання</a>
-    <a href="../roadmap/">Плани</a>
-    <a href="./" aria-current="page">Приватність</a>
-  </nav>
-  <div class="lang" role="group" aria-label="Мова">
-    <span aria-current="true">Укр</span>
-    <a href="../en/privacy/" hreflang="en" lang="en">Eng</a>
-  </div>
-</header>
-
-<main id="main" class="page">
-  <p class="mono">Оновлено 11 грудня 2026 року</p>
-  <h1>Приватність</h1>
-  <p class="lede">Layerdrop не має власного сервера, облікових записів і аналітики. Це стосується і плагіна Figma, і розширення для Chrome. Ваші файли лишаються на вашому комп'ютері та у файлі Figma.</p>
-
-  <h2>Що робить плагін</h2>
-  <ul class="rows">
-    <li><span class="label">Ваші файли</span><div class="text">HTML, архіви, листи й вставлений код обробляються локально у вікні плагіна. Нам вони не надсилаються, бо надсилати немає куди.</div></li>
-    <li><span class="label">Файл Figma</span><div class="text">Плагін створює в ньому шари й стилі. Дані з файла Figma нікуди не надсилаються.</div></li>
-    <li><span class="label">Що зберігається</span><div class="text">На вашому пристрої через сховище плагіна у Figma: вибрана мова й налаштування шарів. У самих шарах: дані про потрібні шрифти для кнопки «Оновити шрифти».</div></li>
-    <li><span class="label">Аналітика</span><div class="text">Немає. Плагін не збирає статистику використання й не вимагає реєстрації.</div></li>
-  </ul>
-
-  <h2>Які запити бувають</h2>
-  <p class="body-text gap-b">Щоб сторінка виглядала як у браузері, плагін відкриває її в ізольованому вікні. Тому мережа все ж використовується:</p>
-  <ul class="rows">
-    <li><span class="label">Ресурси сторінки</span><div class="text">Картинки, стилі, шрифти й скрипти, на які посилається сама сторінка, завантажуються звідти, де лежать. Власники цих серверів можуть бачити такі запити, як і під час звичайного відкриття сторінки в браузері.</div></li>
-    <li><span class="label">Google Fonts</span><div class="text">Якщо шрифт не завантажився, плагін запитує його в Google Fonts за назвою. Вміст ваших файлів при цьому не передається.</div></li>
-    <li><span class="label">Скрипти сторінки</span><div class="text">Вони виконуються в ізольованому вікні (<code>sandbox="allow-scripts"</code>) і не мають доступу до плагіна та файла Figma. Але вони можуть робити власні запити в інтернет і передавати те, що є на самій сторінці. Не імпортуйте сторінки, яким не довіряєте.</div></li>
-    <li><span class="label">Доступ до мережі</span><div class="text">Figma показує для плагіна мітку Unrestricted, бо сторінка може посилатися на будь-який домен, і наперед їх не знати.</div></li>
-  </ul>
-
-  <h2 id="chrome">Розширення Chrome</h2>
-  <p class="body-text gap-b">Розширення Layerdrop для Chrome зберігає відкриту сторінку у файл <code>.layerdrop</code>, який потім читає плагін. Ось що воно робить із даними:</p>
-  <ul class="rows">
-    <li><span class="label">Що воно читає</span><div class="text">Лише вкладку, де ви натиснули «Зняти сторінку», і лише в цю мить: текст, розмітку, стилі, картинки й шрифти сторінки. Інші вкладки й історію браузера розширення не бачить.</div></li>
-    <li><span class="label">Куди це йде</span><div class="text">У файл у вашій папці завантажень. Нам нічого не надсилається, бо сервера в розширення немає. Файл ніде, крім вашого комп'ютера, не зберігається, доки ви самі його не передасте.</div></li>
-    <li><span class="label">Особисті дані</span><div class="text">Якщо на сторінці є ваше ім'я, листи чи інші особисті дані, вони потраплять у файл, як і на знімок екрана. Поводьтесь із файлом як із самою сторінкою. Значення полів пароля у файл не потрапляють.</div></li>
-    <li><span class="label">Запити</span><div class="text">Розширення ще раз завантажує картинки, шрифти й стилі, на які посилається сторінка, з тих самих адрес, щоб вкласти їх у файл. Для відео з YouTube воно завантажує обкладинку з <code>i.ytimg.com</code>. Якщо ви дали дозвіл на всі сайти, такі запити йдуть разом із cookie цих сайтів, як і у звичайному браузері. Інших запитів немає.</div></li>
-    <li><span class="label">Що зберігається</span><div class="text">У сховищі розширення на вашому пристрої: вибрана мова й галочки опцій.</div></li>
-    <li><span class="label">Дозволи</span><div class="text"><code>activeTab</code> дає доступ до вкладки, де натиснули кнопку. <code>scripting</code> запускає на ній знімання. Доступ до всіх сайтів необов'язковий: Chrome питає про нього окремо, і його можна вимкнути будь-коли.</div></li>
-    <li><span class="label">Аналітика</span><div class="text">Немає. Розширення не збирає статистику, не продає й не передає дані третім сторонам і не використовує їх ні для чого, крім створення файла.</div></li>
-  </ul>
-
-  <h2>Цей сайт</h2>
-  <ul class="rows">
-    <li><span class="label">Що тут є</span><div class="text">Статичні сторінки. Без форм, cookie й аналітики. Шрифти лежать на самому сайті.</div></li>
-    <li><span class="label">Хостинг</span><div class="text">Сайт розміщено на GitHub Pages. GitHub може обробляти технічні дані відвідувань, зокрема IP-адресу, за власною політикою.</div></li>
-  </ul>
-
-  <h2>Контакт</h2>
-  <p class="body-text">Питання й повідомлення про помилки залишайте в коментарях на <a href="https://www.figma.com/community/plugin/1700656590680542626" rel="noopener">сторінці плагіна у Figma Community</a> або у вкладці підтримки розширення в Chrome Web Store.</p>
-</main>
-
-<footer>
-  <a class="logo" href="../"><img src="../assets/icon.svg" alt="" width="28" height="28">Layerdrop</a>
-  <p>Незалежний плагін, не пов'язаний із Figma, Inc. Figma є торговою маркою Figma, Inc.</p>
-</footer>
+<p>Layerdrop has moved to <a href="https://layerdrop.infocraft.com.ua/privacy/">https://layerdrop.infocraft.com.ua/privacy/</a>.</p>
+<p lang="uk">Layerdrop переїхав на <a href="https://layerdrop.infocraft.com.ua/privacy/">https://layerdrop.infocraft.com.ua/privacy/</a>.</p>
 </body>
 </html>

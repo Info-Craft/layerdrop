@@ -2,118 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chrome extension: HTML to Figma - Layerdrop</title>
-<meta name="description" content="The Layerdrop Chrome extension saves the open page to a file, and the Layerdrop plugin turns it into editable Figma layers. Works on pages behind a login. Free, Beta.">
-<link rel="canonical" href="https://info-craft.github.io/layerdrop/en/chrome/">
-<link rel="alternate" hreflang="uk" href="https://info-craft.github.io/layerdrop/chrome/">
-<link rel="alternate" hreflang="en" href="https://info-craft.github.io/layerdrop/en/chrome/">
-<link rel="alternate" hreflang="x-default" href="https://info-craft.github.io/layerdrop/en/chrome/">
-<meta name="theme-color" content="#F4F4EE">
-<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
-<link rel="icon" href="../../assets/icon-128.png" type="image/png">
-<link rel="preload" href="../../assets/fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/site.css?v=6">
-<script src="../../assets/community-link.js" defer></script>
+<title>Layerdrop has moved</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://layerdrop.infocraft.com.ua/en/chrome/">
+<meta http-equiv="refresh" content="0; url=https://layerdrop.infocraft.com.ua/en/chrome/">
+<script>location.replace("https://layerdrop.infocraft.com.ua/en/chrome/" + location.hash);</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <a class="logo" href="../"><img src="../../assets/icon.svg" alt="" width="34" height="34">Layerdrop</a>
-  <nav aria-label="Sections">
-    <a href="../#features">Features</a>
-    <a href="./" aria-current="page">Extension</a>
-    <a href="../#compare">Compare</a>
-    <a href="../#install">Install</a>
-    <a href="../#faq">Questions</a>
-    <a href="../roadmap/">Roadmap</a>
-    <a href="../privacy/">Privacy</a>
-  </nav>
-  <div class="lang" role="group" aria-label="Language">
-    <a href="../../chrome/" hreflang="uk" lang="uk">Укр</a>
-    <span aria-current="true">Eng</span>
-  </div>
-</header>
-
-<main id="main">
-<section class="hero">
-  <div class="hero-grid">
-    <div class="hero-copy">
-      <p class="mono">Layerdrop for Chrome. Free, Beta</p>
-      <h1>The open page.<br>Layers <span class="ink2">in Figma</span></h1>
-      <p class="lede">The extension saves the page you have open in Chrome to a <code>.layerdrop</code> file. The Layerdrop plugin in Figma turns it into editable layers. The page can also be saved as one HTML file or a ZIP. It works on pages behind a login and on JavaScript sites, with no need to save the page by hand.</p>
-      <div class="actions">
-        <a class="btn" href="#" data-chrome-link hidden>Add from Chrome Web Store</a>
-        <a class="btn" href="https://www.figma.com/community/plugin/1700656590680542626" rel="noopener">Plugin on Figma Community</a>
-      </div>
-      <p class="status" data-chrome-pending>The extension is in review at the Chrome Web Store. The install link will appear here.</p>
-    </div>
-    <figure class="hero-shot">
-      <div class="sheet"><img src="../../assets/shots/chrome-popup.png" width="1280" height="800" alt="The Layerdrop extension window over an open page: the Save as choice of Layerdrop, Single file and Full page, the options Hover states, Banners and pop-ups, Dark theme, and the Capture page button."></div>
-      <figcaption>The extension window. It is also available in Ukrainian.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section id="what">
-  <h2>What it <span class="ink2">captures</span></h2>
-  <ul class="rows">
-    <li><span class="label">The whole page</span><div class="text">The extension scrolls to the end of the page and waits for content that appears later. Blocks that fade in on scroll become ordinary layers, and carousel slides become hidden layers in their place.</div></li>
-    <li><span class="label">Hover states</span><div class="text">Buttons and links become components with Default and Hover variants, connected in the prototype.</div></li>
-    <li><span class="label">Banners and pop-ups</span><div class="text">Cookie banners, chats and pop-ups become separate frames next to the page. When unchecked, they stay out of the file.</div></li>
-    <li><span class="label">Dark theme</span><div class="text">A separate frame. The extension may press the site's theme switch. It clicks nothing else.</div></li>
-    <li><span class="label">Complex graphics</span><div class="text"><code>clip-path</code>, skew, CSS filters, text on a path, <code>canvas</code> and video frames are drawn as pictures in their place.</div></li>
-  </ul>
-</section>
-
-<section id="formats">
-  <h2>Save <span class="ink2">as</span></h2>
-  <ul class="rows">
-    <li><span class="label">Layerdrop</span><div class="text">Always selected first. A <code>.layerdrop</code> file made for the plugin: hover states, the dark theme, banners and pop-ups come through only in this format.</div></li>
-    <li><span class="label">Single file (.html)</span><div class="text">One file with images, styles and fonts inside. It opens in any browser, and the plugin imports it too.</div></li>
-    <li><span class="label">Full page (.zip)</span><div class="text">A zip with <code>index.html</code> and a folder of images, styles and fonts. The plugin imports it at any width.</div></li>
-  </ul>
-  <p class="after body-text">The page's scripts are left out of the HTML and ZIP copies. Typed passwords are masked in every format.</p>
-</section>
-
-<section id="how">
-  <h2>How it <span class="ink2">works</span></h2>
-  <ol class="rows steps">
-    <li><span class="num">1</span><div class="text">Open the page. Open any menus, dialogs or FAQ answers that need a click yourself.</div></li>
-    <li><span class="num">2</span><div class="text">Click the Layerdrop icon, pick a format and options, and click Capture page.</div></li>
-    <li><span class="num">3</span><div class="text">The first time, the extension explains why it asks for access to all sites. You can allow it or capture without it.</div></li>
-    <li><span class="num">4</span><div class="text">While capturing, a blue screen with the steps and a Cancel button covers the page. Afterwards the page comes back as it was. Please stay on the tab.</div></li>
-    <li><span class="num">5</span><div class="text">The file appears in your downloads. Open the Layerdrop plugin in Figma, drop the file into its window and click Import.</div></li>
-  </ol>
-  <p class="after body-text">You need Layerdrop plugin 2.1 or newer. The capture is as wide as the browser window. For the narrow version of a site, turn on device mode in DevTools.</p>
-</section>
-
-<section id="permissions">
-  <h2>Permissions</h2>
-  <ul class="rows">
-    <li><span class="label"><code>activeTab</code></span><div class="text">Access only to the tab where you clicked the button, and only at that moment.</div></li>
-    <li><span class="label"><code>scripting</code></span><div class="text">Runs the capture in that tab.</div></li>
-    <li><span class="label">All sites, optional</span><div class="text">Reads images, fonts and styles the page takes from other addresses. The capture works without it, but such images may become gray placeholders. Chrome asks for it separately, and you can turn it off at any time.</div></li>
-  </ul>
-  <p class="after body-text">The extension sends no data to a server, because it has none. The file may contain personal data from the page, so treat it like the page itself. Password field values don't go into the file. See the <a href="../privacy/#chrome">privacy policy</a> for details.</p>
-</section>
-
-<section id="limits">
-  <h2>Beta <span class="ink2">limits</span></h2>
-  <ul class="rows">
-    <li><span class="label">Closed blocks</span><div class="text">The extension doesn't open menus and FAQ answers that need a click. Open the ones you need before capturing.</div></li>
-    <li><span class="label">JavaScript hover</span><div class="text">Hover effects drawn by the site's scripts don't work everywhere.</div></li>
-    <li><span class="label">Browser pages</span><div class="text">Chrome's own pages and the extension store can't be captured. That's how the browser works.</div></li>
-    <li><span class="label">Embeds from other sites</span><div class="text">Maps and players from other sites become gray placeholders. YouTube videos get their cover image.</div></li>
-  </ul>
-</section>
-</main>
-
-<footer>
-  <a class="logo" href="../"><img src="../../assets/icon.svg" alt="" width="28" height="28">Layerdrop</a>
-  <nav aria-label="Sections"><a href="../#features">Features</a><a href="./">Extension</a><a href="../#install">Install</a><a href="../roadmap/">Roadmap</a></nav>
-  <p>This page describes extension version 1.1 Beta. <a href="../privacy/">Privacy</a></p>
-  <p>An independent extension, not affiliated with Figma, Inc. or Google. Figma is a trademark of Figma, Inc. Chrome is a trademark of Google LLC.</p>
-</footer>
+<p>Layerdrop has moved to <a href="https://layerdrop.infocraft.com.ua/en/chrome/">https://layerdrop.infocraft.com.ua/en/chrome/</a>.</p>
+<p lang="uk">Layerdrop переїхав на <a href="https://layerdrop.infocraft.com.ua/en/chrome/">https://layerdrop.infocraft.com.ua/en/chrome/</a>.</p>
 </body>
 </html>
